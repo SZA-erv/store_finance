@@ -1,4 +1,4 @@
-# Sari Sari Store Inventory Finance
+# Tindahan Capital
 
 Sari Sari Store Inventory Finance addresses this by turning the workflow into a Stellar testnet record with clear state transitions. Local merchants need programmable settlement, receipts, and credit rails that are cheaper than traditional intermediaries.
 
